@@ -2,7 +2,7 @@
 
 A drawing board that looks like a blueprint. You can draw, measure, add animations and ask an AI on your own PC to draw for you. Then you export a picture or a GIF.
 
-![Project Demo](./public/demo.gif)
+![Project Demo](./public/preview.gif)
 
 Everything runs on your PC. No account and no internet needed (the fonts need internet the first time).
 
